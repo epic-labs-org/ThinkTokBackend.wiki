@@ -1,6 +1,6 @@
 We welcome contributions! Please follow these guidelines:
 
-### ✅ How to Contribute
+## ✅ How to Contribute
 1. Fork the Repository
 2. Clone the Repository
 
